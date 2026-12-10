@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Manrope, Unbounded } from "next/font/google";
+import { Manrope, Rubik } from "next/font/google";
 import { CartDrawer } from "@/components/CartDrawer";
 import { Footer } from "@/components/Footer";
 import { Header } from "@/components/Header";
@@ -9,15 +9,15 @@ import { ToastBanner } from "@/components/ToastBanner";
 import { StoreProvider } from "@/lib/store-context";
 import "./globals.css";
 
-const unbounded = Unbounded({
-  subsets: ["latin", "cyrillic"],
-  weight: ["500", "600", "700", "800"],
-  variable: "--font-unbounded",
+const rubik = Rubik({
+  subsets: ["latin", "cyrillic", "cyrillic-ext"],
+  weight: ["500", "600", "700", "800", "900"],
+  variable: "--font-rubik",
   display: "swap",
 });
 
 const manrope = Manrope({
-  subsets: ["latin", "cyrillic"],
+  subsets: ["latin", "cyrillic", "cyrillic-ext"],
   weight: ["400", "500", "600", "700", "800"],
   variable: "--font-manrope",
   display: "swap",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="mn" className={`${unbounded.variable} ${manrope.variable}`}>
+    <html lang="mn" className={`${rubik.variable} ${manrope.variable}`}>
       <body className="min-h-[100dvh] flex flex-col bg-[#FFFDF7] text-[#111827] antialiased">
         <StoreProvider>
           <Header />

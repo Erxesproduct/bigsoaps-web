@@ -10,7 +10,7 @@
   --color-cobalt: #2D3FE0;
   --color-mint: #10B981;
 
-  --font-display: var(--font-unbounded), system-ui, sans-serif;
+  --font-display: var(--font-rubik), var(--font-manrope), system-ui, sans-serif;
   --font-sans: var(--font-manrope), -apple-system, BlinkMacSystemFont, sans-serif;
 }
 
