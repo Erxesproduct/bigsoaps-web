@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-cream: #FFFDF7;
+  --color-ink: #111827;
+  --color-coral: #FF5E3A;
+  --color-mango: #FFB800;
+  --color-ocean: #00A896;
+  --color-berry: #E93E83;
+  --color-cobalt: #2D3FE0;
+  --color-mint: #10B981;
+
+  --font-display: var(--font-unbounded), system-ui, sans-serif;
+  --font-sans: var(--font-manrope), -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #FFFDF7;
+  color: #111827;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: #FFFDF7;
+  color: #111827;
+  font-family: var(--font-sans);
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button,
+a {
+  touch-action: manipulation;
+}
+
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+}
+
+::selection {
+  background-color: #FFB800;
+  color: #111827;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Neo-Pop playful crisp offset shadow */
+.pop-card {
+  border: 2px solid #111827;
+  box-shadow: 4px 4px 0px #111827;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.pop-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px #111827;
+}
+
+.pop-btn {
+  border: 2px solid #111827;
+  box-shadow: 3px 3px 0px #111827;
+  transition: transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.pop-btn:hover {
+  transform: translate(-1.5px, -1.5px);
+  box-shadow: 5px 5px 0px #111827;
+}
+
+.pop-btn:active {
+  transform: translate(1.5px, 1.5px);
+  box-shadow: 1px 1px 0px #111827;
+}
+
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 26s linear infinite;
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
