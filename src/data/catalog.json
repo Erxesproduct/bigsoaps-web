@@ -1,0 +1,1880 @@
+{
+  "importedAt": "2026-12-10T08:25:45.091Z",
+  "sourceDomain": "bigsoaps.mn",
+  "sourceShopId": 42564,
+  "shop": {
+    "name": "San Francisco Soap Company Mongolia",
+    "shortName": "SAN FRANCISCO SOAP CO.",
+    "taglineMn": "Америкийн Калифорнийн тансаг үнэрт том саван ба бие арчилгаа",
+    "sloganEn": "BIG BARS. BOLD SCENTS. PURE CALIFORNIA JOY.",
+    "logo": "/images/bigsoaps-logo.jpg",
+    "remoteLogo": "https://cdn.zochil.shop/524b8bcd-98bc-4231-bb8b-0fe9c92e7332.jpg",
+    "phone": "80045577",
+    "email": "info@bigsoaps.mn",
+    "facebookUrl": "https://www.facebook.com/bigsoaps",
+    "instagramUrl": "https://www.instagram.com/sanfranciscosoap_mongolia",
+    "deliveryPolicy": "Баталгаажсан захиалгыг 24-48 цагийн дотор хаягын дагуу хүргэнэ. Та хүргүүлэх хаягаа (дэлгэрэнгүй), холбоо барих утасны дугаараа үнэн зөв бөглөнө үү.",
+    "paymentPolicy": "Та сонгосон бүтээгдэхүүний төлбөрийг урьдчилан бүрэн төлснөөр захиалга баталгаажиж хүргэлт хийгдэнэ.",
+    "deliveryProvider": "BOOKLO",
+    "deliveryFeeMnt": 6000,
+    "estimatedDeliveryHours": "24–48 цаг",
+    "hasQpayReference": true
+  },
+  "categories": [
+    {
+      "id": 336509,
+      "name": "ЭРЭГТЭЙ",
+      "parentId": null,
+      "image": "https://cdn.zochil.shop/82668287-8a3b-4879-9d7e-f6bdb65d947a_t500.jpg",
+      "isFeatured": true,
+      "children": [
+        {
+          "id": 337375,
+          "name": "САВАН",
+          "parentId": 336509,
+          "image": null,
+          "isFeatured": false,
+          "children": [
+            {
+              "id": 337376,
+              "name": "Man bar",
+              "parentId": 337375,
+              "image": null,
+              "isFeatured": false,
+              "children": []
+            },
+            {
+              "id": 337377,
+              "name": "Filthy man",
+              "parentId": 337375,
+              "image": null,
+              "isFeatured": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 350384,
+          "name": "Man bar Midnight Amber",
+          "parentId": 336509,
+          "image": "https://cdn.zochil.shop/487219f4-8c67-424a-bcef-ff2d64984375_t500.png",
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 343067,
+          "name": "Man bar Spiced Tobacco",
+          "parentId": 336509,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 337383,
+          "name": "Hair & Body",
+          "parentId": 336509,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 337384,
+          "name": "Shampoo + Coditioner",
+          "parentId": 336509,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 336510,
+          "name": "Бэлгийн багц",
+          "parentId": 336509,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 337379,
+          "name": "Body lotion (Биеийн тос)",
+          "parentId": 336509,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 337374,
+          "name": "Body mist (Биеийн үнэртэн)",
+          "parentId": 336509,
+          "image": "https://cdn.zochil.shop/9ccd21ac-ed04-4db0-8db6-dce6de7441a5_t500.webp",
+          "isFeatured": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 350782,
+      "name": "Ижил үнэртэй бүтээгдэхүүнүүд",
+      "parentId": null,
+      "image": "https://cdn.zochil.shop/dc90f4e1-004c-4afa-83ed-84efdfd7906a_t500.png",
+      "isFeatured": false,
+      "children": [
+        {
+          "id": 350790,
+          "name": "Jasmin + Sandalwood",
+          "parentId": 350782,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 350789,
+          "name": "Bitch bar - Brazilian sun + Vanilla salt",
+          "parentId": 350782,
+          "image": "https://cdn.zochil.shop/4bd43225-ffab-41ea-9511-b9c0a3bbd08e_t500.png",
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 350788,
+          "name": "Bitch bar - Sweet musk + Magnolia blossom",
+          "parentId": 350782,
+          "image": "https://cdn.zochil.shop/bcce0595-a06b-4918-a586-0e0b9f29e557_t500.png",
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 350787,
+          "name": "Bitch bar - Waterlily + Seagrass",
+          "parentId": 350782,
+          "image": "https://cdn.zochil.shop/b4d88545-b7f3-4cbe-a7be-eb3f28a0299a_t500.png",
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 350786,
+          "name": "Man bar Silver sage + Bergamot",
+          "parentId": 350782,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 350785,
+          "name": "Man bar Spiced Tobacco",
+          "parentId": 350782,
+          "image": "https://cdn.zochil.shop/7283f6af-17aa-49aa-9237-118604c44bab_t500.png",
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 350784,
+          "name": "Man bar Midnight amber",
+          "parentId": 350782,
+          "image": "https://cdn.zochil.shop/917196fd-099c-4070-ab07-d071997bb3b8_t500.png",
+          "isFeatured": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 336511,
+      "name": "ЭМЭГТЭЙ",
+      "parentId": null,
+      "image": "https://cdn.zochil.shop/f616a5fa-ddba-4f6e-9931-742c0b935e57_t500.jpg",
+      "isFeatured": true,
+      "children": [
+        {
+          "id": 336512,
+          "name": "САВАН",
+          "parentId": 336511,
+          "image": null,
+          "isFeatured": false,
+          "children": [
+            {
+              "id": 337380,
+              "name": "Bitch bar",
+              "parentId": 336512,
+              "image": null,
+              "isFeatured": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 340199,
+          "name": "BITCH BAR",
+          "parentId": 336511,
+          "image": null,
+          "isFeatured": false,
+          "children": [
+            {
+              "id": 350385,
+              "name": "BITCH BAR collection sale",
+              "parentId": 340199,
+              "image": null,
+              "isFeatured": false,
+              "children": []
+            },
+            {
+              "id": 343070,
+              "name": "BITCH BAR Sweet musk + Magnolia blossom",
+              "parentId": 340199,
+              "image": null,
+              "isFeatured": false,
+              "children": []
+            },
+            {
+              "id": 343069,
+              "name": "BITCH BAR Brazilian sun + Vanilla salt",
+              "parentId": 340199,
+              "image": null,
+              "isFeatured": false,
+              "children": []
+            },
+            {
+              "id": 343068,
+              "name": "BITCH BAR Waterlilly + Seagrass",
+              "parentId": 340199,
+              "image": null,
+              "isFeatured": false,
+              "children": []
+            }
+          ]
+        },
+        {
+          "id": 337381,
+          "name": "Body lotion (Биеийн тос)",
+          "parentId": 336511,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 337382,
+          "name": "Body mist (Биеийн үнэртэн)",
+          "parentId": 336511,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 336515,
+      "name": "БЭЛГИЙН БАГЦ",
+      "parentId": null,
+      "image": "https://cdn.zochil.shop/ea6cf65f-45e7-48be-9650-b1501a1b7186_t500.webp",
+      "isFeatured": true,
+      "children": [
+        {
+          "id": 337403,
+          "name": "Man bar Travel gift set",
+          "parentId": 336515,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 337404,
+          "name": "Man bar minis set of 6",
+          "parentId": 336515,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 337371,
+      "name": "БИЕ АРЧИЛГАА",
+      "parentId": null,
+      "image": "https://cdn.zochil.shop/86e2e56e-c76b-47be-8021-eea7caee5d9f_t500.webp",
+      "isFeatured": true,
+      "children": [
+        {
+          "id": 337406,
+          "name": "Shampoo + Coditioner",
+          "parentId": 337371,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 337405,
+          "name": "Hair & Body",
+          "parentId": 337371,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 337387,
+          "name": "Гарын шингэн саван",
+          "parentId": 337371,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 337385,
+          "name": "Гарын тос",
+          "parentId": 337371,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 337373,
+          "name": "Биеийн тос",
+          "parentId": 337371,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 337372,
+          "name": "Биеийн үнэртэн",
+          "parentId": 337371,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        }
+      ]
+    },
+    {
+      "id": 336513,
+      "name": "ЯМААНЫ СҮҮТЭЙ САВАН",
+      "parentId": null,
+      "image": "https://cdn.zochil.shop/f4852f04-c5db-4209-97f9-7389132a6956_t500.jpg",
+      "isFeatured": true,
+      "children": [
+        {
+          "id": 337386,
+          "name": "Goat milk soaps set of 3",
+          "parentId": 336513,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        },
+        {
+          "id": 336514,
+          "name": "Goat milk Sandalwood",
+          "parentId": 336513,
+          "image": null,
+          "isFeatured": false,
+          "children": []
+        }
+      ]
+    }
+  ],
+  "banners": [
+    {
+      "id": 48266,
+      "title": "Banner",
+      "image": "https://cdn.zochil.shop/e4d2db95-1678-4b58-8093-d8fa4c968870.jpg"
+    }
+  ],
+  "bestsellerIds": [
+    916169,
+    916091,
+    916086,
+    916181,
+    915905,
+    916097,
+    916164,
+    916173,
+    916172,
+    916160,
+    916188,
+    916120,
+    916131,
+    916180,
+    916177,
+    916129,
+    916151,
+    915904,
+    915906,
+    916138
+  ],
+  "products": [
+    {
+      "id": 916169,
+      "slug": "midnight-amber-hair-wash-shampoo-conditioner-916169",
+      "name": "Midnight amber Hair wash Shampoo + Conditioner - Ангижруулагчтай шампунь",
+      "sku": "SF-916169",
+      "categoryId": 336509,
+      "categoryIds": [
+        336509,
+        337384,
+        337371,
+        337406,
+        340179,
+        350384,
+        350784
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 45000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/fdff97fb-7441-4bda-9a98-fb1cb24a0c5e.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Midnight amber Hair wash Shampoo + Conditioner - Ангижруулагчтай шампунь",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 1,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:26:35.944Z",
+      "updatedAt": "2026-12-03T06:17:11.825Z"
+    },
+    {
+      "id": 916091,
+      "slug": "man-bar-travel-gift-set-midnight-amber-916091",
+      "name": "Man bar Travel gift set - Midnight amber",
+      "sku": "SF-916091",
+      "categoryId": 336515,
+      "categoryIds": [
+        336515,
+        336510,
+        337371,
+        337403,
+        340179,
+        336509,
+        350384,
+        350784
+      ],
+      "rootCategoryId": 336515,
+      "rootCategoryIds": [
+        336515,
+        336509,
+        337371,
+        350782
+      ],
+      "categoryName": "БЭЛГИЙН БАГЦ",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 79900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c43cd451-8b07-456b-beb9-e1d93d57ab24.webp",
+        "https://cdn.zochil.shop/e146a2fc-d837-402e-b29f-04141ec9024e.webp",
+        "https://cdn.zochil.shop/0f77f203-00ca-487a-9451-098691f51297.webp"
+      ],
+      "shortDescription": "Man bar Midnight amber аяны бэлгийн багцад:\n1. Man bar midnight amber mini биеийн хатуу саван - 4oz (113гр)\n2. Ангижруулагчтай шампунь мини 59мл\n3. Биеийн мист (биеийн үнэртэй ус) 88мл\n4. Бие угаагч (гуужуулагч)\nГоёмсог төмөр хайрцагтай.",
+      "description": "Man bar Midnight amber аяны бэлгийн багцад:\n1. Man bar midnight amber mini биеийн хатуу саван - 4oz (113гр)\n2. Ангижруулагчтай шампунь мини 59мл\n3. Биеийн мист (биеийн үнэртэй ус) 88мл\n4. Бие угаагч (гуужуулагч)\nГоёмсог төмөр хайрцагтай.",
+      "options": [],
+      "isFeatured": true,
+      "isBestseller": true,
+      "bestsellerRank": 2,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": true,
+      "createdAt": "2026-07-24T03:42:32.598Z",
+      "updatedAt": "2026-11-14T02:09:58.641Z"
+    },
+    {
+      "id": 916086,
+      "slug": "man-bars-6-916086",
+      "name": "Man bars 6-тай бэлгийн багц",
+      "sku": "SF-916086",
+      "categoryId": 336515,
+      "categoryIds": [
+        336515,
+        336510,
+        336509,
+        337375,
+        337404
+      ],
+      "rootCategoryId": 336515,
+      "rootCategoryIds": [
+        336515,
+        336509
+      ],
+      "categoryName": "БЭЛГИЙН БАГЦ",
+      "scentFamily": "jasmine-sandalwood",
+      "audience": "men",
+      "price": 59900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/92c0a3af-9b32-47c3-bf26-ec3ba4b7a3ba.webp",
+        "https://cdn.zochil.shop/773b51df-7aba-404d-9509-fe7e088a6329.webp"
+      ],
+      "shortDescription": "Man bar-ын 3 төрлийн тансаг үнэртэй савангуудтай бэлгийн багц. \nГоёмсог арьсан хайрцагтай 🎁 \n💙 Man bar Silver sage + Bergamot mini 2ш\n🤎 Man bar Cardomom + Juniper mini 2ш\n♥️ Man bar Exotic musk + Sandalwood min 2ш",
+      "description": "Man bar-ын 3 төрлийн тансаг үнэртэй савангуудтай бэлгийн багц. \nГоёмсог арьсан хайрцагтай 🎁 \n💙 Man bar Silver sage + Bergamot mini 2ш\n🤎 Man bar Cardomom + Juniper mini 2ш\n♥️ Man bar Exotic musk + Sandalwood min 2ш",
+      "options": [],
+      "isFeatured": true,
+      "isBestseller": true,
+      "bestsellerRank": 3,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": true,
+      "createdAt": "2026-07-24T03:37:54.867Z",
+      "updatedAt": "2026-11-10T11:09:03.504Z"
+    },
+    {
+      "id": 916181,
+      "slug": "hand-cream-jasmine-sandalwood-916181",
+      "name": "Hand cream Jasmine + Sandalwood",
+      "sku": "SF-916181",
+      "categoryId": 336511,
+      "categoryIds": [
+        336511,
+        337371,
+        337385,
+        337387,
+        350790
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭМЭГТЭЙ",
+      "scentFamily": "jasmine-sandalwood",
+      "audience": "women",
+      "price": 15000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/b1ca6941-f2d3-4504-b8c2-ec07dcd01adb.jpg"
+      ],
+      "shortDescription": "Жасмин болон Зандан модны тансаг үнэртэй цүнхний гарын тос",
+      "description": "Жасмин болон Зандан модны тансаг үнэртэй цүнхний гарын тос",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 4,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:40:37.679Z",
+      "updatedAt": "2026-11-09T23:56:23.985Z"
+    },
+    {
+      "id": 915905,
+      "slug": "man-bar-midnight-amber-moisturizing-915905",
+      "name": "Man bar Midnight amber (Moisturizing) биеийн саван",
+      "sku": "SF-915905",
+      "categoryId": 337376,
+      "categoryIds": [
+        337376,
+        337375,
+        336509,
+        340179,
+        350384,
+        350784
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        350782
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/52640295-51bd-48dc-b080-307b5a5d984c.jpg"
+      ],
+      "shortDescription": "San Francisco Soap Company — Man bar Midnight amber (Moisturizing) биеийн саван",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 5,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-23T12:36:12.925Z",
+      "updatedAt": "2026-11-11T08:33:57.208Z"
+    },
+    {
+      "id": 916097,
+      "slug": "man-bar-travel-gift-set-silver-sage-bergamot-916097",
+      "name": "Man bar Travel gift set - Silver sage + Bergamot",
+      "sku": "SF-916097",
+      "categoryId": 336510,
+      "categoryIds": [
+        336510,
+        336515,
+        337371,
+        336509,
+        337403,
+        350786
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        336515,
+        337371,
+        350782
+      ],
+      "categoryName": "Бэлгийн багц",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 79900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/076d6a4c-6d07-45ac-bff9-38f30025901d.webp",
+        "https://cdn.zochil.shop/0716cd91-74d2-45e2-a8ad-b1ff55d83de6.webp",
+        "https://cdn.zochil.shop/21465a5c-4d1b-4cc2-82d4-9c2c6ccf4aa4.webp"
+      ],
+      "shortDescription": "Man bar Silver sage + Bergamot аяны бэлгийн багцад:\n1. Man bar silver sage + bergamot mini биеийн хатуу саван - 4oz (113гр)\n2. Ангижруулагчтай шампунь мини 59мл\n3. Биеийн мист (биеийн үнэртэй ус) 88мл\n4. Бие угаагч (гуужуулагч)\nГоёмсог төмөр хайрцагтай.",
+      "description": "Man bar Silver sage + Bergamot аяны бэлгийн багцад:\n1. Man bar silver sage + bergamot mini биеийн хатуу саван - 4oz (113гр)\n2. Ангижруулагчтай шампунь мини 59мл\n3. Биеийн мист (биеийн үнэртэй ус) 88мл\n4. Бие угаагч (гуужуулагч)\nГоёмсог төмөр хайрцагтай.",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 6,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": true,
+      "createdAt": "2026-07-24T03:49:31.902Z",
+      "updatedAt": "2026-11-29T09:40:16.691Z"
+    },
+    {
+      "id": 916164,
+      "slug": "man-bar-mini-hair-body-cedar-sandalwood-916164",
+      "name": "Man bar mini Hair & Body - Cedar + Sandalwood",
+      "sku": "SF-916164",
+      "categoryId": 336509,
+      "categoryIds": [
+        336509,
+        337375,
+        337383,
+        337405,
+        337371
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        337371
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "jasmine-sandalwood",
+      "audience": "men",
+      "price": 25000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/9e65fc05-f2be-4adc-bbea-5a95aff7fb3b.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Man bar mini Hair & Body - Cedar + Sandalwood",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 7,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:20:58.358Z",
+      "updatedAt": "2026-11-09T05:07:35.613Z"
+    },
+    {
+      "id": 916173,
+      "slug": "exotic-musk-sandalwood-hair-wash-shampoo-conditioner-916173",
+      "name": "Exotic musk & Sandalwood Hair wash Shampoo + Conditioner - Ангижруулагчтай шампунь",
+      "sku": "SF-916173",
+      "categoryId": 336509,
+      "categoryIds": [
+        336509,
+        337384,
+        337371,
+        337406
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        337371
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "jasmine-sandalwood",
+      "audience": "men",
+      "price": 45000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/c972e8fb-57a9-4805-918e-1c888040bf0b.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Exotic musk & Sandalwood Hair wash Shampoo + Conditioner - Ангижруулагчтай шампунь",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 8,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:29:22.035Z",
+      "updatedAt": "2026-09-28T15:36:14.687Z"
+    },
+    {
+      "id": 916172,
+      "slug": "silver-sage-bergamot-hair-wash-shampoo-conditioner-916172",
+      "name": "Silver sage & Bergamot Hair wash Shampoo + Conditioner - Ангижруулагчтай шампунь",
+      "sku": "SF-916172",
+      "categoryId": 336509,
+      "categoryIds": [
+        336509,
+        337384,
+        337371,
+        337406,
+        350786
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "california-classic",
+      "audience": "men",
+      "price": 45000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/1da94777-ac2c-4516-b1ac-af33e1ffa3af.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Silver sage & Bergamot Hair wash Shampoo + Conditioner - Ангижруулагчтай шампунь",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 9,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:28:27.112Z",
+      "updatedAt": "2026-12-03T06:17:11.432Z"
+    },
+    {
+      "id": 916160,
+      "slug": "man-bar-cardamom-juniper-916160",
+      "name": "Man bar Cardamom + Juniper биеийн саван",
+      "sku": "SF-916160",
+      "categoryId": 336509,
+      "categoryIds": [
+        336509,
+        337375,
+        337376
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/907b7edb-4d35-4d1b-abb0-d4b5b630401f.jpg"
+      ],
+      "shortDescription": "San Francisco Soap Company — Man bar Cardamom + Juniper биеийн саван",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 10,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:12:55.176Z",
+      "updatedAt": "2026-11-25T06:46:02.392Z"
+    },
+    {
+      "id": 916188,
+      "slug": "botanical-tassel-hand-soap-jasmine-sandalwood-916188",
+      "name": "BOTANICAL TASSEL HAND SOAP Jasmine + Sandalwood - Гарын шингэн саван",
+      "sku": "SF-916188",
+      "categoryId": 337371,
+      "categoryIds": [
+        337371,
+        337387,
+        336511,
+        350790
+      ],
+      "rootCategoryId": 337371,
+      "rootCategoryIds": [
+        337371,
+        336511,
+        350782
+      ],
+      "categoryName": "БИЕ АРЧИЛГАА",
+      "scentFamily": "jasmine-sandalwood",
+      "audience": "women",
+      "price": 49900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/ad87e64b-f059-406c-a2c7-bcc754d80859.webp"
+      ],
+      "shortDescription": "Жасмин болон Зандан модны тансаг үнэртэй гарын шингэн саван",
+      "description": "Жасмин болон Зандан модны тансаг үнэртэй гарын шингэн саван",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 11,
+      "isNewArrival": true,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:55:50.539Z",
+      "updatedAt": "2026-12-08T13:11:07.678Z"
+    },
+    {
+      "id": 916120,
+      "slug": "body-mist-man-bar-midnight-amber-916120",
+      "name": "Body mist (Биеийн үнэртэн) - Man bar Midnight amber",
+      "sku": "SF-916120",
+      "categoryId": 337374,
+      "categoryIds": [
+        337374,
+        336509,
+        337372,
+        337371,
+        340179,
+        350384,
+        350784
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        337371,
+        350782
+      ],
+      "categoryName": "Body mist (Биеийн үнэртэн)",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 45000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/af3adf1d-e798-49ed-99f3-e5d703c9895a.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Body mist (Биеийн үнэртэн) - Man bar Midnight amber",
+      "description": "",
+      "options": [],
+      "isFeatured": true,
+      "isBestseller": true,
+      "bestsellerRank": 12,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T04:10:14.433Z",
+      "updatedAt": "2026-10-19T02:02:36.647Z"
+    },
+    {
+      "id": 916131,
+      "slug": "bitch-bar-brazilian-sun-vanilla-salt-916131",
+      "name": "Bitch bar - Brazilian sun + Vanilla salt биеийн саван",
+      "sku": "SF-916131",
+      "categoryId": 336512,
+      "categoryIds": [
+        336512,
+        337380,
+        336511,
+        340199,
+        343069,
+        350789
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        350782
+      ],
+      "categoryName": "САВАН",
+      "scentFamily": "brazilian-sun",
+      "audience": "women",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/1a50ea18-c63b-45eb-990b-b666b12dfaa3.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Bitch bar - Brazilian sun + Vanilla salt биеийн саван",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 13,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T04:33:04.069Z",
+      "updatedAt": "2026-10-19T02:04:28.703Z"
+    },
+    {
+      "id": 916180,
+      "slug": "waterlily-seagrass-body-mist-916180",
+      "name": "Waterlily + Seagrass Body mist (Биеийн үнэртэн)",
+      "sku": "SF-916180",
+      "categoryId": 336511,
+      "categoryIds": [
+        336511,
+        337382,
+        337371,
+        337372,
+        340199,
+        343068,
+        350787
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭМЭГТЭЙ",
+      "scentFamily": "waterlily",
+      "audience": "women",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/b150324a-3ae2-4f9b-8241-aafbd68a05dc.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Waterlily + Seagrass Body mist (Биеийн үнэртэн)",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 14,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:37:43.933Z",
+      "updatedAt": "2026-11-09T06:23:40.162Z"
+    },
+    {
+      "id": 916177,
+      "slug": "waterlily-seagrass-body-lotion-916177",
+      "name": "Waterlily + Seagrass Body lotion (Биеийн тос)",
+      "sku": "SF-916177",
+      "categoryId": 336511,
+      "categoryIds": [
+        336511,
+        337381,
+        337371,
+        337373,
+        340199,
+        343068,
+        350787
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭМЭГТЭЙ",
+      "scentFamily": "waterlily",
+      "audience": "women",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/cc2fd026-0b3a-4a4f-8167-2e960811d4bb.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Waterlily + Seagrass Body lotion (Биеийн тос)",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 15,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:34:25.608Z",
+      "updatedAt": "2026-11-09T06:23:39.731Z"
+    },
+    {
+      "id": 916129,
+      "slug": "body-lotion-man-bar-midnight-amber-916129",
+      "name": "Body lotion (Биеийн тос) - Man bar Midnight amber",
+      "sku": "SF-916129",
+      "categoryId": 337379,
+      "categoryIds": [
+        337379,
+        337373,
+        337371,
+        336509,
+        340179,
+        350384,
+        350784
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        337371,
+        350782
+      ],
+      "categoryName": "Body lotion (Биеийн тос)",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/efbac27b-7d9e-4d18-8963-300a2308be45.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Body lotion (Биеийн тос) - Man bar Midnight amber",
+      "description": "",
+      "options": [],
+      "isFeatured": true,
+      "isBestseller": true,
+      "bestsellerRank": 16,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T04:29:59.635Z",
+      "updatedAt": "2026-11-11T08:33:57.608Z"
+    },
+    {
+      "id": 916151,
+      "slug": "man-bar-spiced-tobacco-916151",
+      "name": "Man bar Spiced Tobacco биеийн саван",
+      "sku": "SF-916151",
+      "categoryId": 336509,
+      "categoryIds": [
+        336509,
+        337375,
+        337376,
+        343067,
+        350785
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        350782
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/08b5e844-234b-4b92-ba75-75d0a7476fac.jpg",
+        "https://cdn.zochil.shop/e110838d-7b5a-4cba-b24a-a063ceb7c0a7.webp",
+        "https://cdn.zochil.shop/619cbb9e-ee15-4bb2-a4e3-76c067836c45.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Man bar Spiced Tobacco биеийн саван",
+      "description": "",
+      "options": [],
+      "isFeatured": true,
+      "isBestseller": true,
+      "bestsellerRank": 17,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:02:29.363Z",
+      "updatedAt": "2026-10-19T02:01:00.980Z"
+    },
+    {
+      "id": 915904,
+      "slug": "man-bar-silver-sage-bergamot-deep-cleansing-915904",
+      "name": "Man bar Silver sage + Bergamot (Deep cleansing) биеийн саван",
+      "sku": "SF-915904",
+      "categoryId": 337376,
+      "categoryIds": [
+        337376,
+        337375,
+        336509,
+        350786
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        350782
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/4017bfbf-402d-4aff-971f-b3b598b578c2.jpg"
+      ],
+      "shortDescription": "San Francisco Soap Company — Man bar Silver sage + Bergamot (Deep cleansing) биеийн саван",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 18,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-23T12:32:36.396Z",
+      "updatedAt": "2026-11-09T05:07:36.041Z"
+    },
+    {
+      "id": 915906,
+      "slug": "filthy-man-whiskey-tobacco-915906",
+      "name": "Filthy man Whiskey & Tobacco",
+      "sku": "SF-915906",
+      "categoryId": 337320,
+      "categoryIds": [
+        337320,
+        337377,
+        337375,
+        336509
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "california-classic",
+      "audience": "men",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/41e61627-d7f2-43b9-9252-13bc3d921f28.jpg"
+      ],
+      "shortDescription": "San Francisco Soap Company — Filthy man Whiskey & Tobacco",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 19,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-23T12:38:02.206Z",
+      "updatedAt": "2026-09-28T13:06:25.886Z"
+    },
+    {
+      "id": 916138,
+      "slug": "bitch-bar-waterlily-seagrass-916138",
+      "name": "Bitch bar - Waterlily + Seagrass биеийн саван",
+      "sku": "SF-916138",
+      "categoryId": 336511,
+      "categoryIds": [
+        336511,
+        336512,
+        337380,
+        340199,
+        343068,
+        350787
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        350782
+      ],
+      "categoryName": "ЭМЭГТЭЙ",
+      "scentFamily": "waterlily",
+      "audience": "women",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/22b6bb94-dfb1-4f07-b651-e9b425349442.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Bitch bar - Waterlily + Seagrass биеийн саван",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": true,
+      "bestsellerRank": 20,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T04:42:09.374Z",
+      "updatedAt": "2026-12-03T06:17:12.204Z"
+    },
+    {
+      "id": 984513,
+      "slug": "jasmin-sandalwood-984513",
+      "name": "Jasmin + Sandalwood гар арчилгаа",
+      "sku": "SF-984513",
+      "categoryId": 337371,
+      "categoryIds": [
+        337371,
+        350790,
+        350782
+      ],
+      "rootCategoryId": 337371,
+      "rootCategoryIds": [
+        337371,
+        350782
+      ],
+      "categoryName": "БИЕ АРЧИЛГАА",
+      "scentFamily": "jasmine-sandalwood",
+      "audience": "unisex",
+      "price": 64900,
+      "salePrice": 59900,
+      "discountPercent": 8,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/0cc07cb2-982c-497b-81d8-30da3821506d.png"
+      ],
+      "shortDescription": "1. Jasmin + Sandalwood Hand wash - 49900₮\n2. Jasmin + Sandalwood Hand cream - 15000₮",
+      "description": "1. Jasmin + Sandalwood Hand wash - 49900₮\n2. Jasmin + Sandalwood Hand cream - 15000₮",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": true,
+      "isOnSale": true,
+      "isGiftSet": false,
+      "createdAt": "2026-10-19T07:18:58.925Z",
+      "updatedAt": "2026-10-21T23:37:18.920Z"
+    },
+    {
+      "id": 984510,
+      "slug": "man-bar-midnight-amber-moisturizing-984510",
+      "name": "Man bar Midnight Amber (Moisturizing)",
+      "sku": "SF-984510",
+      "categoryId": 350384,
+      "categoryIds": [
+        350384,
+        350784,
+        350782
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        350782
+      ],
+      "categoryName": "Man bar Midnight Amber",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 249700,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/fd2dd67c-ad06-411b-9934-414dd55cb72d.png"
+      ],
+      "shortDescription": "1. Биеийн саван 283гр - 39900₮\n2. Биеийн тос - 39900₮\n3. Ангижруулагчтай шампунь - 45000₮\n4. Биеийн мист - 45000₮\n5. Мини багц - 79900₮",
+      "description": "1. Биеийн саван 283гр - 39900₮\n2. Биеийн тос - 39900₮\n3. Ангижруулагчтай шампунь - 45000₮\n4. Биеийн мист - 45000₮\n5. Мини багц - 79900₮",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": true,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-10-19T07:16:14.004Z",
+      "updatedAt": "2026-10-19T07:16:14.053Z"
+    },
+    {
+      "id": 984508,
+      "slug": "man-bar-spiced-tobacco-984508",
+      "name": "Man bar Spiced Tobacco",
+      "sku": "SF-984508",
+      "categoryId": 343067,
+      "categoryIds": [
+        343067,
+        350785,
+        350782
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        350782
+      ],
+      "categoryName": "Man bar Spiced Tobacco",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 84900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/7c75eb8b-f58b-4be8-a92e-9afd7d8dde07.png"
+      ],
+      "shortDescription": "1. Биеийн саван 283гр - 39900₮\n2. Ангижруулагчтай шампунь - 45000₮",
+      "description": "1. Биеийн саван 283гр - 39900₮\n2. Ангижруулагчтай шампунь - 45000₮",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": true,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-10-19T07:10:28.584Z",
+      "updatedAt": "2026-10-19T07:10:51.971Z"
+    },
+    {
+      "id": 983477,
+      "slug": "bitch-bar-sweet-musk-magnolia-blossom-983477",
+      "name": "Bitch bar - Sweet musk + Magnolia blossom эмэгтэй бие арчилгааны багц",
+      "sku": "SF-983477",
+      "categoryId": 336511,
+      "categoryIds": [
+        336511,
+        343070,
+        336515,
+        337371,
+        350385,
+        350788,
+        350782
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        336515,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭМЭГТЭЙ",
+      "scentFamily": "sweet-musk",
+      "audience": "women",
+      "price": 79800,
+      "salePrice": 66000,
+      "discountPercent": 17,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/f63ccd0c-6937-4835-847a-b2f736db4bbe.png"
+      ],
+      "shortDescription": "Багцад: \n1. Биеийн тос (177мл)\n2. Биеийн мист (177мл)",
+      "description": "Багцад: \n1. Биеийн тос (177мл)\n2. Биеийн мист (177мл)",
+      "options": [],
+      "isFeatured": true,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": true,
+      "isOnSale": true,
+      "isGiftSet": true,
+      "createdAt": "2026-10-16T10:53:23.169Z",
+      "updatedAt": "2026-10-19T07:11:48.614Z"
+    },
+    {
+      "id": 983466,
+      "slug": "bitch-bar-brazilian-sun-vanilla-salt-983466",
+      "name": "Bitch bar - Brazilian sun + Vanilla salt эмэгтэй бие арчилгааны багц",
+      "sku": "SF-983466",
+      "categoryId": 336511,
+      "categoryIds": [
+        336511,
+        343069,
+        336515,
+        337371,
+        350385,
+        350789,
+        350782
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        336515,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭМЭГТЭЙ",
+      "scentFamily": "brazilian-sun",
+      "audience": "women",
+      "price": 119700,
+      "salePrice": 99000,
+      "discountPercent": 17,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/1f4b756a-874a-45f2-b203-a116707a7205.png"
+      ],
+      "shortDescription": "Багцад: \n1. Биеийн саван (283гр) - 2 сарын хэрэглээ\n2. Биеийн тос (177мл)\n3. Биеийн мист (177мл)",
+      "description": "Багцад: \n1. Биеийн саван (283гр) - 2 сарын хэрэглээ\n2. Биеийн тос (177мл)\n3. Биеийн мист (177мл)",
+      "options": [],
+      "isFeatured": true,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": true,
+      "isOnSale": true,
+      "isGiftSet": true,
+      "createdAt": "2026-10-16T10:28:07.366Z",
+      "updatedAt": "2026-10-25T13:53:07.646Z"
+    },
+    {
+      "id": 951056,
+      "slug": "bitch-bar-waterlily-seagrass-951056",
+      "name": "Bitch bar - Waterlily + Seagrass эмэгтэй бие арчилгааны багц",
+      "sku": "SF-951056",
+      "categoryId": 336511,
+      "categoryIds": [
+        336511,
+        343068,
+        336515,
+        350385,
+        350787,
+        350782
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        336515,
+        350782
+      ],
+      "categoryName": "ЭМЭГТЭЙ",
+      "scentFamily": "waterlily",
+      "audience": "women",
+      "price": 119700,
+      "salePrice": 99000,
+      "discountPercent": 17,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/2d20cf83-4ef2-4a6b-96ed-41c79c09c8d8.png"
+      ],
+      "shortDescription": "Багцад: \n1. Биеийн саван (283гр) - 2 сарын хэрэглээ\n2. Биеийн тос (177мл)\n3. Биеийн мист (177мл)",
+      "description": "Багцад: \n1. Биеийн саван (283гр) - 2 сарын хэрэглээ\n2. Биеийн тос (177мл)\n3. Биеийн мист (177мл)",
+      "options": [],
+      "isFeatured": true,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": true,
+      "isOnSale": true,
+      "isGiftSet": true,
+      "createdAt": "2026-09-06T02:07:30.412Z",
+      "updatedAt": "2026-11-11T08:33:58.272Z"
+    },
+    {
+      "id": 916186,
+      "slug": "goat-milk-soaps-set-creamy-mango-jabara-fruit-papaya-916186",
+      "name": "Goat milk soaps set - Creamy mango + Jabara fruit + Papaya",
+      "sku": "SF-916186",
+      "categoryId": 336513,
+      "categoryIds": [
+        336513,
+        337386,
+        336511
+      ],
+      "rootCategoryId": 336513,
+      "rootCategoryIds": [
+        336513,
+        336511
+      ],
+      "categoryName": "ЯМААНЫ СҮҮТЭЙ САВАН",
+      "scentFamily": "goat-milk",
+      "audience": "women",
+      "price": 49900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/8a240458-2fd8-4665-85a9-a7fa4189a00a.jpg"
+      ],
+      "shortDescription": "Үндсэн найрлага ямааны сүүтэй ба жимсний зөөлөн тансаг үнэр болон тостой байгалийн гаралтай 3 төрлийн биеийн савангуудтай багц:\n1. Ямааны сүү + Манго + Манго тостой\n2. Ямааны сүү + Жабара жимс + Усан үзмийн үрийн тос\n3. Ямааны сүү + Папаяа + Ший тос + Кокосын тос",
+      "description": "Үндсэн найрлага ямааны сүүтэй ба жимсний зөөлөн тансаг үнэр болон тостой байгалийн гаралтай 3 төрлийн биеийн савангуудтай багц:\n1. Ямааны сүү + Манго + Манго тостой\n2. Ямааны сүү + Жабара жимс + Усан үзмийн үрийн тос\n3. Ямааны сүү + Папаяа + Ший тос + Кокосын тос",
+      "options": [],
+      "isFeatured": true,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": true,
+      "isOnSale": false,
+      "isGiftSet": true,
+      "createdAt": "2026-07-24T05:50:31.627Z",
+      "updatedAt": "2026-10-29T09:33:05.622Z"
+    },
+    {
+      "id": 916179,
+      "slug": "sweet-musk-magnolia-blossom-body-mist-916179",
+      "name": "Sweet musk + Magnolia Blossom Body mist (Биеийн үнэртэн)",
+      "sku": "SF-916179",
+      "categoryId": 336511,
+      "categoryIds": [
+        336511,
+        337382,
+        337372,
+        337371,
+        340199,
+        343070,
+        350788
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭМЭГТЭЙ",
+      "scentFamily": "sweet-musk",
+      "audience": "women",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/17ce1f38-83ad-4190-9155-6a2766737ef7.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Sweet musk + Magnolia Blossom Body mist (Биеийн үнэртэн)",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:36:47.537Z",
+      "updatedAt": "2026-10-19T02:05:45.020Z"
+    },
+    {
+      "id": 916178,
+      "slug": "brazilian-sun-vanilla-salt-body-mist-916178",
+      "name": "Brazilian sun + Vanilla salt Body mist (Биеийн үнэртэн)",
+      "sku": "SF-916178",
+      "categoryId": 336511,
+      "categoryIds": [
+        336511,
+        337382,
+        337371,
+        337372,
+        340199,
+        343069,
+        350789
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭМЭГТЭЙ",
+      "scentFamily": "brazilian-sun",
+      "audience": "women",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/886e67b8-8c46-4e93-9b3b-0f75415abf80.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Brazilian sun + Vanilla salt Body mist (Биеийн үнэртэн)",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:35:50.813Z",
+      "updatedAt": "2026-11-09T15:13:56.246Z"
+    },
+    {
+      "id": 916176,
+      "slug": "sweet-musk-magnolia-blossom-body-lotion-916176",
+      "name": "Sweet musk + Magnolia Blossom Body lotion (Биеийн тос)",
+      "sku": "SF-916176",
+      "categoryId": 336511,
+      "categoryIds": [
+        336511,
+        337381,
+        337371,
+        337373,
+        340199,
+        343070,
+        350788
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭМЭГТЭЙ",
+      "scentFamily": "sweet-musk",
+      "audience": "women",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/93e557f1-581f-4f94-a8ad-139686297ceb.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Sweet musk + Magnolia Blossom Body lotion (Биеийн тос)",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:33:48.565Z",
+      "updatedAt": "2026-10-19T02:06:22.603Z"
+    },
+    {
+      "id": 916175,
+      "slug": "brazilian-sun-vanilla-salt-body-lotion-916175",
+      "name": "Brazilian sun + Vanilla salt Body lotion (Биеийн тос)",
+      "sku": "SF-916175",
+      "categoryId": 336511,
+      "categoryIds": [
+        336511,
+        337381,
+        337371,
+        337373,
+        340199,
+        343069,
+        350789
+      ],
+      "rootCategoryId": 336511,
+      "rootCategoryIds": [
+        336511,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭМЭГТЭЙ",
+      "scentFamily": "brazilian-sun",
+      "audience": "women",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/ca126998-be33-4ded-886a-b2c8c64a3d08.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Brazilian sun + Vanilla salt Body lotion (Биеийн тос)",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:33:07.682Z",
+      "updatedAt": "2026-11-03T08:05:23.156Z"
+    },
+    {
+      "id": 916174,
+      "slug": "spiced-tobacco-hair-wash-shampoo-conditioner-916174",
+      "name": "Spiced Tobacco Hair wash Shampoo + Conditioner - Ангижруулагчтай шампунь",
+      "sku": "SF-916174",
+      "categoryId": 336509,
+      "categoryIds": [
+        336509,
+        337384,
+        337371,
+        337406,
+        343067,
+        350785
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        337371,
+        350782
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 45000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/781fbc42-257c-4142-930e-d86648ab60fb.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Spiced Tobacco Hair wash Shampoo + Conditioner - Ангижруулагчтай шампунь",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:30:17.385Z",
+      "updatedAt": "2026-11-25T06:46:01.098Z"
+    },
+    {
+      "id": 916163,
+      "slug": "man-bar-mini-hair-body-redwood-clove-916163",
+      "name": "Man bar mini Hair & Body - Redwood + Clove",
+      "sku": "SF-916163",
+      "categoryId": 336509,
+      "categoryIds": [
+        336509,
+        337375,
+        337383,
+        337405,
+        337371
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        337371
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 25000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/3522ad70-00e7-4dc2-87b1-d72741c59575.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Man bar mini Hair & Body - Redwood + Clove",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:19:07.000Z",
+      "updatedAt": "2026-11-25T06:46:01.762Z"
+    },
+    {
+      "id": 916162,
+      "slug": "man-bar-mini-hair-body-ebony-wood-coffee-916162",
+      "name": "Man bar mini Hair & Body - Ebony wood + Coffee",
+      "sku": "SF-916162",
+      "categoryId": 336509,
+      "categoryIds": [
+        336509,
+        337375,
+        337383,
+        337405,
+        337371
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509,
+        337371
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 25000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/f8d62b00-d031-4743-bb50-8adda75e6334.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Man bar mini Hair & Body - Ebony wood + Coffee",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:18:16.603Z",
+      "updatedAt": "2026-09-29T05:18:17.144Z"
+    },
+    {
+      "id": 916155,
+      "slug": "man-bar-malt-espresso-916155",
+      "name": "Man bar Malt Espresso биеийн саван",
+      "sku": "SF-916155",
+      "categoryId": 336509,
+      "categoryIds": [
+        336509,
+        337375,
+        337376
+      ],
+      "rootCategoryId": 336509,
+      "rootCategoryIds": [
+        336509
+      ],
+      "categoryName": "ЭРЭГТЭЙ",
+      "scentFamily": "man-bar",
+      "audience": "men",
+      "price": 39900,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/4c71a636-ad53-45d7-8ac9-6d41d1b71788.webp",
+        "https://cdn.zochil.shop/9df3f3e5-de27-4660-8ea8-f872f372a60d.webp"
+      ],
+      "shortDescription": "San Francisco Soap Company — Man bar Malt Espresso биеийн саван",
+      "description": "",
+      "options": [],
+      "isFeatured": true,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-24T05:05:26.388Z",
+      "updatedAt": "2026-09-28T13:07:48.682Z"
+    },
+    {
+      "id": 915903,
+      "slug": "goat-milk-sandalwood-915903",
+      "name": "Goat milk sandalwood - Ямааны сүүтэй биеийн саван",
+      "sku": "SF-915903",
+      "categoryId": 336514,
+      "categoryIds": [
+        336514,
+        337320,
+        336513
+      ],
+      "rootCategoryId": 336513,
+      "rootCategoryIds": [
+        336513
+      ],
+      "categoryName": "Goat milk Sandalwood",
+      "scentFamily": "goat-milk",
+      "audience": "unisex",
+      "price": 35000,
+      "salePrice": null,
+      "discountPercent": null,
+      "currency": "MNT",
+      "images": [
+        "https://cdn.zochil.shop/a81df2c8-91fc-44c6-a8f9-d2c45a70a9af.jpg"
+      ],
+      "shortDescription": "San Francisco Soap Company — Goat milk sandalwood - Ямааны сүүтэй биеийн саван",
+      "description": "",
+      "options": [],
+      "isFeatured": false,
+      "isBestseller": false,
+      "bestsellerRank": null,
+      "isNewArrival": false,
+      "isOnSale": false,
+      "isGiftSet": false,
+      "createdAt": "2026-07-23T12:30:02.200Z",
+      "updatedAt": "2026-09-02T02:42:41.928Z"
+    }
+  ]
+}
